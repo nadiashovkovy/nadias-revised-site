@@ -1,7 +1,7 @@
 import React from 'react';
 
 const RESUME_URL =
-  'https://drive.google.com/file/d/1asU6QslqWdDk1wAYH65C-MN26xJnkp4k/view?usp=sharing';
+  'https://drive.google.com/file/d/1mNE7VdYU4c9djDk0RK28nUJH65sUPGWY/view?usp=sharing';
 
 export default function Hero() {
   return (
