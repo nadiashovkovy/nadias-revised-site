@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><base href="/dashboard/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build your content dashboard</title>
+<meta name="description" content="Seven copy-paste prompts for a calendar, b-roll library, video editor, hooks vault and more.">
+<meta property="og:title" content="Build your content dashboard">
+<meta property="og:description" content="Seven copy-paste prompts for a calendar, b-roll library, video editor, hooks vault and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/dashboard">
+<meta property="og:image" content="https://nadiashovkovy.com/dashboard/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ECE6DD,#1B1716);--ink:light-dark(#1B1716,#ECE6DD);--sub:light-dark(#655b52,#A89C90);--line:light-dark(#1B171630,#ECE6DD30);--card:light-dark(#FFFDF9,#26201f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:#1B1716;color:#ECE6DD}
+header div{max-width:1080px;margin:auto;padding:48px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+h1{font-size:clamp(40px,7vw,64px);line-height:1;letter-spacing:-.04em;margin:0 0 18px}
+em{font-family:"Instrument Serif",serif;font-weight:400;font-size:1.12em;letter-spacing:-.02em}
+header p{margin:0;max-width:44ch}
+header img{width:100%;display:block;border:10px solid #FFFDF9;border-radius:10px;transform:rotate(1.2deg)}
+main{max-width:1080px;margin:auto;padding:12px 20px 64px}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px 36px;padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;line-height:1.1;letter-spacing:-.03em;margin:0 0 10px}article p{margin:0 0 14px;max-width:46ch}
+pre{margin:0;background:var(--card);border-radius:10px;padding:20px;font:400 14.5px/1.6 "JetBrains Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+button{font:700 16px Inter,sans-serif;background:#E7A1B5;color:#1B1716;border:0;border-radius:8px;min-height:46px;padding:0 20px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+mark{background:#E7A1B5;color:#1B1716;padding:0 .2em;border-radius:3px}
+@media(max-width:720px){header div,article{grid-template-columns:minmax(0,1fr)}header div{padding:36px 20px}}
+</style></head><body>
+<header><div><section><h1>build <em>yours</em></h1><p>Paste the first prompt into a new Claude chat. Then paste the others into the same chat, one at a time, in any order. Skip the tools you don’t need, and swap anything <mark>[in brackets]</mark> for your own.</p></section><img src="dashboard.jpg" alt="My content dashboard, open on the calendar, with three posts planned for Monday"></div></header>
+<main>
+<article><section><h2>start here</h2><p>This makes the empty dashboard and gets saving to work before anything else goes in.</p></section><pre>Build me a content dashboard as an artifact: one page with a menu for six tools (calendar, b-roll library, video editor, trial reels, hooks vault, brand kit). Leave each tool empty for now with one line saying what will go there.
+
+Everything I add has to still be there when I close the page and open it on another device, so use the artifact's saved storage, not the browser's. Prove it works: let me add one test post, reload, and see it.
+
+My look: [background color], [text color], [one accent color], and [font]. Make it work on my phone too. Don't fill it with made-up posts or numbers.</pre></article>
+<article><section><h2>the calendar</h2><p>Your week on one page, with ideas and finished posts side by side.</p></section><pre>Build the calendar. Show one week at a time, with a switch to see the month. Each post is a card with its cover, title, time and stage: idea, making, scheduled or posted.
+
+I can add an idea, open a card to edit it, and drag an idea to another day. On my phone, let me change the day from the card instead. Posted cards can't be dragged.
+
+Give posted cards a place for views, likes, comments, saves and shares that I can type in. I usually post at [9 am and 6 pm], so show those as empty slots I can tap. My time zone is [time zone].</pre></article>
+<article><section><h2>the b-roll library</h2><p>For the clips you filmed, forgot about, and then filmed again.</p></section><pre>Build the b-roll library. I can upload photos and short clips, give each one a name, folder and tags, and search all of it.
+
+Mark each one as never used, used in a montage, or used as a reel, and let me filter by that. Show folders with a cover picture and a count. Start with these folders: [desk, coffee, city, me].
+
+Shrink big photos before saving them, and tell me clearly when a file is too large.</pre></article>
+<article><section><h2>the video editor</h2><p>The hardest one. Ask for the short version first and test the export early.</p></section><pre>Build a small vertical video editor, 1080 by 1920. I pick clips and photos from my b-roll library or my device, put them in order, trim the start and end, split a clip, and mute it.
+
+I can put captions on top and choose when each one shows, for how long, and how high it sits. Use my fonts and colors from the brand kit. Add a switch that shows where Instagram's buttons will cover the video.
+
+Then export it as a video file. Play the whole cut from start to finish and check that picture, captions and sound line up. Tell me which browsers the export works in.</pre></article>
+<article><section><h2>the hooks vault</h2><p>Save a first line once, then reuse its shape forever.</p></section><pre>Build the hooks vault. Each hook has the line itself, a version with blanks (like "how many ___ until it's a ___"), a type, and whether I've used it.
+
+Types: contrarian, story, curiosity, relatable, unexpected, tension. Let me search, filter by type, copy a hook, and turn one into a new idea on my calendar with one tap.
+
+Start it with these lines, which I wrote or saved: [paste 5 to 10 of your own]. Write the blank version of each and leave my lines as they are.</pre></article>
+<article><section><h2>trial reels</h2><p>A trial reel is shown to people who don’t follow you first, so it’s a good place to test a new opening. Not every account has them yet.</p></section><pre>Build the trial reels planner. List my posted and scheduled reels from the calendar. For each one, let me save other first lines to test, and mark it as planned, trialing, or moved to my grid.
+
+Add a button on each line that opens the reel in my video editor with that line already on screen.
+
+Let me type in the views for each version so I can see which opening did best.</pre></article>
+<article><section><h2>the brand kit</h2><p>My favorite part. Paste a line in, and it tells you what doesn’t sound like you.</p></section><pre>Build the brand kit. Show my colors (tap one to copy its code) and my fonts, with an example of each.
+
+Then add a line checker. I paste a hook, a cover line or a caption, and it lists what breaks my rules. Do this with plain code, not AI, so it's instant.
+
+My rules: covers are 6 words or fewer. Hooks are lowercase. No questions. No long dashes. Flag these words: [just, honestly, game-changer, unlock, elevate].
+
+Here are three captions I wrote and like: [paste them]. Tell me what you notice about how I write, and suggest two more rules.</pre></article>
+</main>
+<script>{for(const a of document.querySelectorAll('article')){const p=a.querySelector('pre'),b=document.createElement('button');b.textContent='copy prompt';b.setAttribute('aria-label','copy prompt: '+a.querySelector('h2').textContent);b.onclick=async()=>{try{await navigator.clipboard.writeText(p.textContent);b.textContent='copied'}catch{getSelection().selectAllChildren(p);b.textContent='selected, now copy it'}setTimeout(()=>b.textContent='copy prompt',2200)};a.querySelector('section').append(b)}
+for(const p of document.querySelectorAll('pre'))p.innerHTML=p.innerHTML.replace(/\[[^\]]+\]/g,'<mark>$&</mark>')}</script>
+</body></html>
