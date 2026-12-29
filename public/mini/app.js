@@ -104,7 +104,7 @@ function step(dt) {
 const cA = new THREE.Color('#ffc890'), cB = new THREE.Color('#8fa0d8'); let fx = HUB[0], fz = HUB[1];
 
 // ---------- camera ----------
-const cam = new THREE.PerspectiveCamera(18, 1, 1, 60), opt = { zoom: 1.75, lean: .78, az: 0, el: 0 }; let W = 1, H = 1, box = [0, 0, 1, 1], drag = null, az = 0, el = 0;
+const cam = new THREE.PerspectiveCamera(18, 1, 1, 200), opt = { zoom: 1.75, lean: .78, az: 0, el: 0 }; let W = 1, H = 1, box = [0, 0, 1, 1], drag = null, az = 0, el = 0;
 function size() { W = innerWidth; H = innerHeight; const q = Math.min(2, devicePixelRatio || 1); R.setPixelRatio(q); R.setSize(W, H, false); const wide = W > 820, l = wide && !document.body.classList.contains('film') ? $('s').getBoundingClientRect().right : 0; box = wide ? [l * .92, 0, W, H] : [0, 0, W, H - Math.min(H * .53, $('s').offsetHeight + 8)]; }
 function draw() {
   az += (opt.az - az) * .12; el += (opt.el - el) * .12; const bw = box[2] - box[0], bh = box[3] - box[1], a = CAM + az, e = .50 + el, z = lerp(1, opt.zoom, smooth(0, 1, focus)), t = V(lerp(0, fx, opt.lean * focus), lerp(1.02, .92, focus), lerp(0, fz, opt.lean * focus));
