@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><base href="/flip/">
+<title>What’s inside a flip phone</title>
+<meta name="description" content="Take a 3D flip phone apart, one piece at a time.">
+<meta property="og:title" content="What’s inside a flip phone">
+<meta property="og:description" content="Take a 3D flip phone apart, one piece at a time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/flip">
+<meta property="og:image" content="https://nadiashovkovy.com/flip/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F7F2EA">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="gl" aria-label="A pink flip phone floating among chrome stars. Drag to look around it."></canvas>
+<header><h1>what’s inside a flip phone</h1><div id="paint" role="group" aria-label="phone color"></div></header>
+<section id="card">
+  <p id="count" role="status"></p>
+  <h2 id="name"></h2><p id="fact"></p>
+  <div class="row"><button id="back">put one back</button><button id="next" class="pink">take a piece off</button></div>
+  <div class="row small"><button id="flip">flip it open</button><button id="all">pull it all apart</button><button id="snd" aria-pressed="true">sound on</button></div>
+</section>
+<input id="file" type="file" accept="image/*" hidden>
+<div id="load"><p>charging the battery</p></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
