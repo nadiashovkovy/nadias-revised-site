@@ -1,0 +1,27 @@
+@font-face{font-family:"Instrument Serif";src:url(instrument-serif-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(instrument-serif-latin-400-italic.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:400;src:url(inter-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Inter;font-weight:500;src:url(inter-latin-500-normal.woff2);font-display:swap}
+:root{--esp:#1B1716;--bone:#ECE6DD;--rose:#E7A1B5;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;background:#F8F3EA;color:var(--esp);font:500 16px/1.4 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
+#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:pointer}
+#top{position:absolute;top:calc(20px + var(--st));left:16px;right:16px;text-align:center;pointer-events:none}
+h1{font:400 clamp(40px,10vw,64px)/1 "Instrument Serif",serif;letter-spacing:-.02em}
+#top p{font-size:15px;color:#6a5d54;margin-top:8px}
+#ui{position:absolute;left:0;right:0;bottom:calc(16px + var(--sb));display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 12px;pointer-events:none}
+#ui>*{pointer-events:auto}
+#slip{position:relative;max-width:min(620px,100%);min-width:220px;padding:13px 24px 12px;background:#fffdf8;color:var(--esp);border-radius:4px;box-shadow:0 10px 26px #5a3d2e33;text-align:center}
+#slip::before{content:"";position:absolute;left:50%;top:-12px;width:84px;height:23px;margin-left:-42px;transform:rotate(-1.8deg);background:#e7a1b5e6;clip-path:polygon(0 0,2.5% 12%,0 25%,2.5% 40%,0 55%,2% 70%,0 85%,2% 100%,100% 100%,98% 86%,100% 70%,97.5% 55%,100% 40%,98% 24%,100% 10%,99% 0)}
+#say{font:italic 400 32px/1.15 "Instrument Serif",serif;min-height:37px;overflow-wrap:anywhere;white-space:pre-wrap}
+#say i{color:#857a70}#say b{display:inline-block;width:2px;height:.85em;background:#c56f8b;vertical-align:-.1em;margin-left:2px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px;padding:0 18px;border-radius:24px;touch-action:manipulation;white-space:nowrap}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+#sets{display:flex;gap:2px;padding:4px;border-radius:28px;background:var(--esp);color:var(--bone)}
+#sets button[aria-pressed=true]{background:var(--rose);color:var(--esp)}
+#acts{display:flex;gap:8px}#acts button{box-shadow:inset 0 0 0 1.4px #1b171655;background:#f8f3eae0}
+#load{position:absolute;inset:0;display:grid;place-items:center;background:#F8F3EA;font:italic 28px "Instrument Serif",serif;transition:opacity .6s;pointer-events:none}
+@media(max-height:560px){#top{display:none}#ui{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:8px}#say{font-size:24px;min-height:28px}}
+@media(max-width:380px){button{padding:0 14px}}
