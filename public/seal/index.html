@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><base href="/seal/">
+<title>Seal a letter until 2028</title>
+<meta name="description" content="Write to future you, and nobody can open it early.">
+<meta property="og:title" content="Seal a letter until 2028">
+<meta property="og:description" content="Write to future you, and nobody can open it early.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/seal">
+<meta property="og:image" content="https://nadiashovkovy.com/seal/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1B1716">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+</head>
+<body data-view="write">
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+<form id="write" class="sheet">
+  <h1><label for="letter">a letter to future you</label></h1>
+  <textarea id="letter" maxlength="4000" required placeholder="dear me in 2028,"></textarea>
+  <div class="row"><label for="date">opens on</label><input id="date" type="date" required value="2028-01-01"><button class="pink" id="go">seal it</button></div>
+  <p class="small">It locks right here in your browser. Your words never leave this page.</p>
+  <button type="button" class="link" data-to="open">open a sealed letter</button>
+</form>
+<p id="say" role="status"></p>
+<section id="sealed" class="sheet">
+  <h2 id="when"></h2>
+  <p>This is your letter now. Copy it somewhere you’ll find it again, like your notes or an email to yourself.</p>
+  <textarea id="out" readonly aria-label="your sealed letter"></textarea>
+  <div class="row"><button class="pink" id="copy">copy sealed letter</button><button data-to="write" id="again">write another</button></div>
+  <p class="small">I can’t open it and neither can you. The key comes from <a href="https://docs.drand.love/docs/timelock-encryption/">drand</a>, a public network, and it needs to be running that day. Keep your own copy of anything you can’t lose.</p>
+</section>
+<form id="open" class="sheet">
+  <h2>open a sealed letter</h2>
+  <div id="mine" class="row"></div>
+  <label for="in">paste the whole sealed letter</label>
+  <textarea id="in" spellcheck="false" placeholder="-----BEGIN AGE ENCRYPTED FILE-----"></textarea>
+  <p id="info" role="status"></p>
+  <div id="step2" hidden>
+    <p><a id="get" target="_blank" rel="noopener">Get the key from drand</a>, then copy everything on that page and paste it here.</p>
+    <label for="key">the key</label><input id="key" autocomplete="off" spellcheck="false" placeholder='{"round": … , "signature": …}'>
+    <button class="pink">open it</button>
+  </div>
+  <button type="button" class="link" data-to="write">write a letter</button>
+</form>
+<section id="read" class="sheet"><p id="words"></p><button class="link" data-to="write">write one back</button></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

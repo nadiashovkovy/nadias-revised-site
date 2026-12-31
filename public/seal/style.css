@@ -1,0 +1,21 @@
+:root{color-scheme:light;--esp:#1B1716;--bone:#ECE6DD;--rose:#E7A1B5;--soft:#5d5048}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{min-height:100dvh;background:var(--esp);color:var(--esp);font:500 16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+main{position:relative;min-height:100dvh;display:grid;place-items:center;padding:calc(20px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom))}
+.sheet{display:none;width:min(520px,100%);padding:28px 26px 18px;background:#f0ebe4;border-radius:4px;box-shadow:0 24px 60px #000a;gap:14px}
+[data-view=write] #write,[data-view=open] #open,[data-view=read] #read,[data-view=sealed] #sealed{display:grid}
+[data-view=sealed] main{place-items:end center}
+h1,h2{font:400 38px/1.05 "Instrument Serif",serif;letter-spacing:-.01em}h2{font-size:32px}h1 label{font:inherit}
+textarea,input{width:100%;font:inherit;color:inherit;background:#fffdfa;border:1px solid #c9beb1;border-radius:6px;padding:12px}
+#letter{height:min(44dvh,380px);resize:none;border:0;padding:4px 0;background:none;font:italic 400 24px/1.4 "Instrument Serif",serif}
+#out,#in{height:110px;resize:none;font:400 13px/1.45 "JetBrains Mono",monospace}#key{font:400 16px/1.4 "JetBrains Mono",monospace}
+::placeholder{color:#7d7065}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row:empty{display:none}.row input{flex:1 1 150px;min-height:46px;padding:8px 12px}
+button{font:inherit;color:inherit;min-height:46px;padding:0 20px;border:1px solid #b9ab9c;border-radius:24px;background:none;cursor:pointer}
+.pink{background:var(--rose);border-color:var(--rose)}.link{border:0;padding:0;justify-self:start;text-decoration:underline;text-underline-offset:4px}
+button:disabled{opacity:.6}a{color:inherit}.small{font-size:14px;color:var(--soft)}#info:empty{display:none}#step2{gap:12px}#step2:not([hidden]){display:grid}#step2 button{justify-self:start}
+:is(button,input,textarea,a):focus-visible{outline:3px solid #b9506f;outline-offset:2px}#letter:focus-visible{outline:0}
+#words{white-space:pre-wrap;overflow-wrap:anywhere;font:italic 400 25px/1.4 "Instrument Serif",serif}
+#say{position:fixed;left:0;right:0;top:calc(9dvh + env(safe-area-inset-top));padding:0 24px;text-align:center;color:var(--bone);font:400 34px/1.1 "Instrument Serif",serif}
+body:not([data-view=seal]) #say{display:none}
