@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><base href="/rules/"><title>3 resolutions for Claude Code</title><meta name="description" content="A short CLAUDE.md file with three rules: look before you build, fix the code not the test, and show proof before you say done.">
+<meta property="og:title" content="3 resolutions for Claude Code">
+<meta property="og:description" content="A short CLAUDE.md file with three rules: look before you build, fix the code not the test, and show proof before you say done.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/rules">
+<meta property="og:image" content="https://nadiashovkovy.com/rules/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap">
+<style>:root{color-scheme:light dark;--bg:light-dark(#F7F2EA,#1B1716);--ink:light-dark(#1B1716,#ECE6DD);--soft:light-dark(#62564d,#b9ada1);--line:light-dark(#d9cfc2,#3b332f)}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}main{max-width:680px;margin:auto;padding:40px 20px 64px}h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.05}h1{font-size:clamp(42px,10vw,64px)}h2{font-size:30px;margin-top:36px}p{margin:12px 0;color:var(--soft)}.file{margin:28px 0 0;background:#1B1716;color:#ECE6DD;border-radius:14px;overflow:hidden;border:1px solid #3b332f}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 18px;background:#2b2523;font:14px "JetBrains Mono",monospace;color:#b9ada1}button{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#E7A1B5;color:#1B1716;font:600 15px Inter,sans-serif;cursor:pointer}button:hover{background:#f0b6c6}button:focus-visible{outline:3px solid #fff;outline-offset:2px}pre{margin:0;padding:20px 18px;font:14.5px/1.6 "JetBrains Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:"JetBrains Mono",monospace;font-size:.92em}ol{padding-left:22px;color:var(--soft)}li{margin:8px 0}a{color:inherit}</style></head><body><main>
+<h1>3 resolutions for my claude</h1><p>Claude Code reads a file called <code>CLAUDE.md</code> at the start of every session. These three rules go in it.</p>
+<div class="file"><div class="bar"><span>CLAUDE.md</span><button id="c">Copy the file</button></div><pre id="f">## before you build
+- search src/components first
+- reuse what's there
+- only make a new component when nothing fits, and say why
+
+## when a test fails
+- fix the code
+- never skip, delete or loosen a test to make it pass
+- if the test itself is wrong, stop and ask me
+
+## before you say done
+- run the tests
+- paste the output
+- list anything you didn't finish</pre></div>
+<h2>How to use it</h2><ol><li>Save it as <code>CLAUDE.md</code> in the top folder of your project. If you already have one, paste these at the end.</li><li>Change <code>src/components</code> to the folder where your components live.</li><li>Start a new session. Claude Code loads the file by itself.</li></ol>
+<p>They're instructions, not locks, so Claude can still miss one. For a rule that must never break, use a <a href="https://code.claude.com/docs/en/hooks">hook</a>.</p></main>
+<script>const b=document.getElementById('c'),f=document.getElementById('f');b.onclick=async()=>{try{await navigator.clipboard.writeText(f.textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(f);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy'}setTimeout(()=>b.textContent='Copy the file',2500)}</script></body></html>
