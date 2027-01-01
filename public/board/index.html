@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><base href="/board/">
+<title>2027 vision board</title>
+<meta name="description" content="A vision board that keeps track. Every picture starts in black and white and colors in as you get closer to the goal.">
+<meta property="og:title" content="2027 vision board">
+<meta property="og:description" content="A vision board that keeps track. Every picture starts in black and white and colors in as you get closer to the goal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/board">
+<meta property="og:image" content="https://nadiashovkovy.com/board/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F7F2EA">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header>
+  <p id="day"></p>
+  <button id="add" class="pink">add a goal</button>
+</header>
+<main>
+  <section id="boardwrap" aria-label="Vision board">
+    <div id="board"></div>
+    <p id="hint"></p>
+  </section>
+  <section id="side" aria-labelledby="sideh">
+    <h1 id="sideh">what’s next</h1>
+    <ul id="list"></ul>
+    <p id="example" hidden>These are example goals. Tap one to change it, or <button id="empty" class="link">start with an empty board</button>.</p>
+    <footer>
+      <p>Saved in this browser. Your goals and photos never leave it, so keep a backup.</p>
+      <div class="row"><button id="save">download a backup</button><button id="load">open a backup</button><input type="file" id="loadf" accept=".json,application/json" hidden></div>
+    </footer>
+  </section>
+</main>
+<dialog id="sheet" aria-labelledby="sname"></dialog>
+<p id="say" role="status"></p>
+<script src="stars.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
