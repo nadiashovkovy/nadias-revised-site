@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><base href="/whisk/">
+<title>Little Matcha</title>
+<meta name="description" content="A 3D iced matcha making game for iPad. Sift, whisk, pour and top your own drink.">
+<meta property="og:title" content="Little Matcha">
+<meta property="og:description" content="A 3D iced matcha making game for iPad. Sift, whisk, pour and top your own drink.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/whisk">
+<meta property="og:image" content="https://nadiashovkovy.com/whisk/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1B1716">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+</head>
+<body>
+<div id="app" data-stage="load">
+  <canvas id="gl" aria-label="3D kitchen counter"></canvas>
+  <p id="hint" role="status"></p>
+
+  <section id="menu" class="paper">
+    <h1>Little <i>Matcha</i></h1>
+    <p class="sub">Pick a drink</p>
+    <ol id="orders"></ol>
+    <button id="play" class="pill">Make this one</button>
+  </section>
+
+  <section id="ticket" class="paper"><i class="tape"></i><div id="tk"></div></section>
+
+  <section id="panel">
+    <ol id="steps"></ol>
+    <div id="meter"></div>
+  </section>
+
+  <section id="review" class="paper"><i class="tape"></i><div id="rv"></div></section>
+
+  <div id="ctl"><button id="undo" class="round" aria-label="Undo"><svg viewBox="0 0 24 24"><path d="M9 6 4.5 10.5 9 15M5 10.5h8.5a5 5 0 0 1 0 10H10"/></svg></button><button id="quit" class="round" aria-label="Back to orders"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <button id="next" class="pill">Next</button>
+  <div id="sys"><button id="mute" class="round" aria-label="Sound on or off"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg></button><button id="full" class="round" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+  <nav id="tray"></nav>
+  <div id="load"><h1>Little <i>Matcha</i></h1><p id="lp">Grinding the tea</p></div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
