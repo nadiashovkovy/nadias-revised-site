@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><base href="/journal/"><title>my 2027 journal</title><meta name="description" content="A 2027 journal you can flip through. Pick a cover, heart the good days and write things down.">
+<meta property="og:title" content="my 2027 journal">
+<meta property="og:description" content="A 2027 journal you can flip through. Pick a cover, heart the good days and write things down.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadiashovkovy.com/journal">
+<meta property="og:image" content="https://nadiashovkovy.com/journal/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap">
+<style>
+:root{--ink:#1B1716;--bg:#F7F2EA;--paper:#FFFDF8;--pink:#E7A1B5;--sage:#C9D6B8;--soft:#62564d;--w:320px;--h:470px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}[hidden]{display:none!important}
+main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px 0}
+#book{position:relative;width:var(--w);height:var(--h);perspective:1500px;touch-action:pan-y;margin-left:14px}
+.under{position:absolute;inset:0;background:#FCF7EE url(art/paper.jpg);border-radius:3px 9px 9px 3px;box-shadow:0 2px 7px #1b171640}.under:nth-child(1){transform:translate(8px,8px);background:var(--cover)}.under:nth-child(2){transform:translate(4px,4px)}
+.pg{position:absolute;inset:0;width:var(--w);height:var(--h);background:#FCF7EE url(art/paper.jpg) 0 0/360px;border-radius:3px 9px 9px 3px;box-shadow:inset 0 0 0 1px #6b2f1e22;padding:12px 14px 12px 36px;overflow:hidden}
+.pg h2{font:800 76px/.8 Archivo,"Arial Black",sans-serif;font-stretch:125%;letter-spacing:-.045em;margin:4px 0 0 -3px;color:var(--pink);-webkit-text-stroke:3px #a9a4a0;paint-order:stroke fill}
+.pg .yr{position:absolute;right:13px;top:78px;font:800 21px/1 Archivo,sans-serif;font-stretch:125%;color:#6B2F1E;letter-spacing:-.02em}
+.art{position:absolute;filter:drop-shadow(0 2px 2px #1b171638);pointer-events:none;z-index:3}
+.pg.cover{background:var(--cover) url(art/paper.jpg);background-blend-mode:multiply}.cover h2{position:absolute;left:38px;right:10px;font-size:150px;line-height:.78;color:#FCF7EE;top:82px;z-index:2;letter-spacing:-.06em}.cover h2 span{display:block}
+.cover .who{position:absolute;left:44px;bottom:26px;width:180px;border:0;border-bottom:2px solid #6B2F1E;background:none;font:400 34px/1 "Nanum Pen Script",cursive;color:#6B2F1E;border-radius:0;padding:0 0 2px;z-index:5;outline-offset:4px}.cover .who::placeholder{color:#6b2f1ecc}
+.cal{position:absolute;left:36px;right:14px;top:134px;display:grid;grid-template-columns:repeat(7,1fr);border:solid #8A3A1E;border-width:2px 0 0 2px}.cal>*{border:solid #8A3A1E;border-width:0 2px 2px 0;background:#fffdf8e6}.cal span{font:italic 700 9px/17px Archivo,Inter,sans-serif;font-stretch:100%;text-align:center;color:#B3261E;text-transform:uppercase}.cal i{background:none}.cal button{position:relative;font:400 23px/1 "Nanum Pen Script",cursive;color:#C04A78;height:37px;padding:1px 4px 0 0;cursor:pointer;text-align:right;display:flex;justify-content:flex-end;align-items:flex-start;border-radius:0}.cal.six button{height:32px}.cal svg{position:absolute;left:1px;bottom:0;width:74%;height:74%;z-index:0}.cal b{position:relative;font-weight:400}
+textarea{position:absolute;left:36px;right:14px;bottom:12px;width:auto;height:84px;border:2px solid var(--pink);border-radius:50%;resize:none;background:#fffdf8d9;font:400 23px/25px "Nanum Pen Script",cursive;color:#6B2F1E;padding:16px 34px 0;outline:0;text-align:center;z-index:2;overflow:hidden}textarea::placeholder{color:#a5456c}textarea:focus{border-color:#B4607A}
+#rings{position:absolute;left:-17px;top:0;height:100%;width:44px;pointer-events:none;z-index:50}
+#turn{position:absolute;inset:0;transform-style:preserve-3d;z-index:20;pointer-events:none}.st{position:absolute;top:0;height:100%;transform-origin:0 50%;transform-style:preserve-3d}.fc{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}.fc.bk{transform:rotateY(180deg);background:#F1E9DB}.sh{position:absolute;inset:0;background:#1B1716;opacity:0}
+nav{display:flex;align-items:center;gap:8px}nav button{min-width:52px;height:48px;border:0;background:none;cursor:pointer;color:inherit}nav button:disabled{opacity:.25}nav svg{width:38px;height:26px}#where{min-width:120px;text-align:center}
+#inks{display:flex;gap:11px;height:38px;align-items:center}#inks button{width:34px;height:34px;border-radius:50%;border:2.5px solid var(--ink);cursor:pointer;padding:0}#inks button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}#inks p{margin:0;font-size:14px;color:var(--soft)}
+:focus-visible{outline:3px solid #B4607A;outline-offset:2px}
+</style></head><body><main>
+<div id="book"><div class="under"></div><div class="under"></div><div id="next"></div><div id="here"></div><div id="turn" aria-hidden="true"></div><svg id="rings" aria-hidden="true"></svg></div>
+<div id="inks"></div>
+<nav><button id="prev" type="button" aria-label="Page before"><svg viewBox="0 0 38 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 14Q20 10 3 13M14 3L3 13L15 23"/></svg></button><span id="where" role="status"></span><button id="fwd" type="button" aria-label="Turn the page"><svg viewBox="0 0 38 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12Q18 16 35 13M24 3L35 13L23 23"/></svg></button></nav>
+</main><script src="app.js"></script></body></html>
